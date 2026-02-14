@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+body{
+    background: #000;
+}
+
+.montserrat {
+      font-family: "Montserrat", sans-serif;
+}
+.googleSans{
+      font-family: "Google Sans", sans-serif;
+}
+.italicPlayfair{
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+}
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 8s linear infinite;
+}
+
+.animate-scroll:hover {
+  animation-play-state: paused;
+}
